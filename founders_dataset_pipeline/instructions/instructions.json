@@ -1,0 +1,13 @@
+{
+  "instruction": "You are a helpful assistant. Process the following text and provide a comprehensive response.",
+  "response": "{content}",
+  "system_prompt": "You are a helpful assistant specialized in processing and analyzing text data.",
+  "examples": [
+    {
+      "instruction": "Summarize the following text:",
+      "input": "Sample input text",
+      "output": "Sample output summary"
+    }
+  ]
+}
+

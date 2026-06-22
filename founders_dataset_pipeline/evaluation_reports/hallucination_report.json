@@ -1,0 +1,20 @@
+[
+    {
+        "question": "What happens if the President directs the Governor to return the law to the North Cachar Hills Autonomous Council or the Karbi Anglong Autonomous Council?",
+        "answer": "Error generating response.",
+        "faithfulness_score": 0.7252201504757702,
+        "reason": "Low faithfulness score (Mock)"
+    },
+    {
+        "question": "In which of the following cases it was held by the Supreme Court that section of Cr.P.C. was applicable to all irrespective of their religion?",
+        "answer": "Error generating response.",
+        "faithfulness_score": 0.7957162010232975,
+        "reason": "Low faithfulness score (Mock)"
+    },
+    {
+        "question": "Which sections of the Indian Penal Code specify offences against the public tranquillity?",
+        "answer": "Error generating response.",
+        "faithfulness_score": 0.7882772430025642,
+        "reason": "Low faithfulness score (Mock)"
+    }
+]

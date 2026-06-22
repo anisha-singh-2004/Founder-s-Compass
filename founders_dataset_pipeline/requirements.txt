@@ -1,0 +1,12 @@
+pandas
+transformers
+peft
+bitsandbytes
+pypdf
+scikit-learn
+datasets
+accelerate
+torch
+pyarrow
+requests
+python-dotenv

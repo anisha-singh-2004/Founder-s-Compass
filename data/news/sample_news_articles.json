@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Indian Startup Funding Reaches $10B in 2024",
+    "content": "Indian startups have raised over $10 billion in funding in 2024, marking a significant recovery from the previous year. Key sectors include fintech, edtech, and healthtech. Major investors like Sequoia India and Accel have been actively participating in Series A and Series B rounds. The government's Startup India initiative has also contributed to this growth by providing tax benefits under Section 80-IAC and simplifying compliance requirements.",
+    "url": "https://example.com/indian-startup-funding-2024",
+    "source": "TechCrunch India",
+    "published_at": "2024-11-20T10:00:00Z",
+    "author": "Tech Reporter",
+    "scraped_at": "2024-11-24T08:30:00Z",
+    "doc_id": "article_001"
+  },
+  {
+    "title": "New Tax Benefits for Startups Announced",
+    "content": "The Ministry of Finance has announced new tax benefits for eligible startups. Under the amended Section 80-IAC, startups can now claim 100% tax exemption for up to 3 consecutive years within their first 10 years of incorporation. Additionally, angel tax has been abolished for registered startups. The DPIIT (Department for Promotion of Industry and Internal Trade) has simplified the recognition process, making it easier for startups to avail these benefits.",
+    "url": "https://example.com/startup-tax-benefits-2024",
+    "source": "Economic Times",
+    "published_at": "2024-11-22T14:30:00Z",
+    "author": "Finance Desk",
+    "scraped_at": "2024-11-24T08:30:00Z",
+    "doc_id": "article_002"
+  },
+  {
+    "title": "Y Combinator Announces New India-Focused Fund",
+    "content": "Y Combinator has launched a dedicated $50 million fund for Indian startups. The fund will focus on early-stage companies in sectors like SaaS, AI, and deep tech. YC has already backed several successful Indian startups including Razorpay, Cleartax, and Meesho. The new fund aims to support 50-100 Indian startups over the next two years, providing seed funding and mentorship through YC's renowned accelerator program.",
+    "url": "https://example.com/yc-india-fund-2024",
+    "source": "YourStory",
+    "published_at": "2024-11-23T09:15:00Z",
+    "author": "Startup Reporter",
+    "scraped_at": "2024-11-24T08:30:00Z",
+    "doc_id": "article_003"
+  },
+  {
+    "title": "Companies Act 2013 Amendments for Startups",
+    "content": "The Ministry of Corporate Affairs (MCA) has proposed amendments to the Companies Act 2013 to ease compliance burden for startups. Key changes include: (1) Exemption from certain board meeting requirements for startups with less than 10 employees, (2) Simplified annual filing process through the MCA21 portal, (3) Reduced penalties for first-time non-compliance, and (4) Fast-track incorporation process within 48 hours. These amendments aim to reduce the regulatory burden and encourage entrepreneurship.",
+    "url": "https://example.com/companies-act-amendments-2024",
+    "source": "Inc42",
+    "published_at": "2024-11-21T16:45:00Z",
+    "author": "Legal Correspondent",
+    "scraped_at": "2024-11-24T08:30:00Z",
+    "doc_id": "article_004"
+  },
+  {
+    "title": "MSME Benefits Extended to Tech Startups",
+    "content": "The government has extended MSME (Micro, Small and Medium Enterprises) benefits to technology startups. Eligible startups can now access: (1) Priority sector lending from banks at lower interest rates, (2) Subsidies for patent filing and trademark registration, (3) Preference in government procurement, and (4) Access to credit guarantee schemes. The MSME classification is based on investment in plant and machinery and annual turnover, making it accessible to most early-stage startups.",
+    "url": "https://example.com/msme-benefits-tech-startups",
+    "source": "Business Standard",
+    "published_at": "2024-11-19T11:20:00Z",
+    "author": "Policy Reporter",
+    "scraped_at": "2024-11-24T08:30:00Z",
+    "doc_id": "article_005"
+  }
+]

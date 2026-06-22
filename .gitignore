@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*keys*.txt
+*secret*.txt
+*token*.txt
+
+# Local databases and indexes
+*.db
+*.sqlite
+*.sqlite3
+**/faiss_index*/
+**/simple_index/
+**/test_index/
+
+# Logs and debug output
+*.log
+logs/
+error_log.txt
+debug_output.txt
+debug_rr_out.txt
+groq_error.txt
+import_error.txt
+rr_error.txt
+test_output.txt
+verification_output.txt
+index_stats_output.txt
+test_auth_output.txt
+
+# Generated/intermediate caches
+*.tmp
+*.bak
+*.resolved
+**/.ipynb_checkpoints/
+
+# Large local artifacts
+*.exe
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+data/cleaned/crunchbase_objects.csv
+data/raw/global/crunchbase/objects.csv
+
+# Vendored external tools
+tools/llama.cpp/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
